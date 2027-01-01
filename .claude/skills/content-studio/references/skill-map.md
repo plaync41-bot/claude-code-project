@@ -15,9 +15,11 @@
 | mattpocock/skills | 질문으로 다듬기, 조사, 글쓰기 | 직접: `grill-me`, `handoff`, `retro`, `writing-fragments`, `writing-shape`, `writing-beats` 등 · 이름: `grilling`, `research`, `prototype`, `writing-for-agents`, `matt-code-review` 등 |
 | JuliusBrussee/caveman | 답변을 아주 짧게 | 직접: `caveman` 등 22개 |
 | DietrichGebert/ponytail | 코드를 가장 작게 | 직접: `ponytail` 등 7개 |
+| 사용자가 준 "AI 직원 여덟 명" 팩 | 짧은 홍보 영상, 첫 문장, 잘된 것 뜯기 | 자동: `crew-video`, `crew-hook`, `crew-breakdown` |
 
 ## 알아 둘 것
 
+- "AI 직원 여덟 명" 팩에서 영상에 쓰는 셋만 스킬로 두었다. 강점·프롬프트·한 장·지도·저울 직원과 기본기는 영상에 쓸 기준만 `craft.md`와 `SKILL.md`에 옮겼고, 출근부(조직도)는 뺐다. 세 스킬의 원본은 plaync41-bot/claude-code-project의 `.claude/skills`에 있다.
 - 플러그인에 딸린 자동 실행 훅은 설치하지 않았다. `caveman`과 `ponytail`의 훅은 모든 대화의 말투를 바꾸고, `superpowers`의 훅은 모든 답변 앞에 스킬 확인을 강제한다. 훅이 없어서 `caveman-stats`는 동작하지 않는다.
 - `caveman-setup`, `caveman-discover`, `caveman-evidence-review`, `caveman-manage`, `caveman-optimize`는 유료 Caveman Cloud용이다. `caveman-compress`는 파일 내용을 모델 제공사로 보낸다. 사용자가 원할 때만 쓴다.
 - mattpocock의 `code-review`는 Claude Code 기본 명령과 이름이 겹쳐 `matt-code-review`로 설치한다.
